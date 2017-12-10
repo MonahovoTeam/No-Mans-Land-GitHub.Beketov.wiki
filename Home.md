@@ -14,7 +14,9 @@
 **Периметр «Бекетов»** — участок НЗ размерами 20х20км в котором и будут происходить действия сценария. 
 
 ### Урон по органам вызывается следующими функциями:
-* `[<damage number>] call NMLHealth_fnc_giveLungDamage;` - урон по легким.
-* `[<damage number>] call NMLHealth_fnc_giveGastroDamage;` - урон по животу.
-* `[<damage number>] call NMLHealth_fnc_giveBrainDamage; `- урон по мозгам.
-* `[<damage number>] call NMLHealth_fnc_giveNevroDamage;` - урон по нервам.
+* `[_damageValue] call NMLHealth_fnc_giveLungDamage;` - урон по легким.
+* `[_damageValue] call NMLHealth_fnc_giveGastroDamage;` - урон по животу.
+* `[_damageValue] call NMLHealth_fnc_giveBrainDamage; `- урон по мозгам.
+* `[_damageValue] call NMLHealth_fnc_giveNevroDamage;` - урон по нервам.
+
+_damageValue должно быть числом. 
