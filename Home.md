@@ -18,5 +18,6 @@
 * `[_damageValue] call NMLHealth_fnc_giveGastroDamage;` - урон по животу.
 * `[_damageValue] call NMLHealth_fnc_giveBrainDamage; `- урон по мозгам.
 * `[_damageValue] call NMLHealth_fnc_giveNevroDamage;` - урон по нервам.
+* `[_damageValue] call NMLHealth_fnc_giveKidneyDamage;` - урон по почкам.
 
 _damageValue должно быть числом. 
