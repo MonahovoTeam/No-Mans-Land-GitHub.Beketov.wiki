@@ -21,3 +21,8 @@
 * `[_damageValue] call NMLHealth_fnc_giveKidneyDamage;` - урон по почкам.
 
 _damageValue должно быть числом. 
+
+### Увеличение дозы токсинов вызывается следующими функциями:
+* `[_damageValue] call NMLHealth_fnc_giveZarine32Dose;` - урон по легким.
+
+_damageValue должно быть числом. 
